@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    
+}
+.social{
+    width: 40px;
+    height: 40px;
+    
+}
+.fotoa{
+    width: 40px;
+    height: 40px;
+}
+.vermelho{
+    width: 40px;
+    height: 40px;
+}
+.rosa{
+    width: 40px;
+    height: 40px;
+}
+footer{
+    height: 40vh;
+    background-color: green;
+  
+}
+
+.Kaka{
+    width: 30vh;
+    height: 30vh;
+   
+}
+.Sasuollo{
+    width: 30vh;
+    height: 30vh;
+   
+}
+
+.roma{
+    width: 30vh;
+    height: 30vh;
+   
+}
+.monteV {
+    background-color: red;
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    
+    
+}
+
+.P {
+    width: 40px;
+    height: 40px;
+   
+}
+
+.paginas{
+    width: 40px;
+    height: 40px;
+    
+}
+.compras{
+    width: 40px;
+    height: 40px;
+    margin-left: 30%;
+    
+}
+.lupa{
+    width: 40px;
+    height: 40px;
+}
+.blusa{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+
+}
+.inter{
+    width: 30vh;
+    height: 30vh;
+}
+.lazio{
+    width: 30vh;
+    height: 30vh;
+}
+.napoli{
+    width: 30vh;
+    height: 30vh;
+}
+.pessoas{
+    width: 30vh;
+    height: 30vh;
+}
+.fiorentina{
+    width: 30vh;
+    height: 30vh;
+}
+.logo_milan{
+    width: 70%;
+    height: 70%;
+   
+}
+ header{ 
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+ }
+ .txt{
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+ }
+ .logaR{
+   margin-left: 40%;
+ }
+.png7{
+    width: 30vh;
+    height: 30vh;
+}
+.serie_A{
+    width: 30vh;
+    height: 30vh;
+}
+.italia{
+    width: 30vh;
+    height: 30vh;
+
+}
+.centro{
+    display: grid;
+ grid-template-columns:repeat(3,1fr);
+}
+.text{
+    text-align: center;
+}
+footer {
+    background-color: #00c853; 
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 16px;
+    
+}
+.logaR input {
+    background-color: #cbd5e1; 
+    border: none;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 16px;
+}
+.logaR {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+.monteV a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+.resto{
+    background-color: #00c853; 
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    
+}
+.icones-container {
+    grid-column: 3;
+    display: flex;
+    gap: 10px;
+}
+.icones-container img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+.titulo-pagina {
+    background-color: red;
+    text-align: center;
+    padding: 30px 20px;
+    color: #ffffff;
+}
+.titulo-pagina h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+.container-pedido {
+    background-color: #e9ecef; 
+    padding: 40px 20px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+}
+.detalhes-pedido {
+    background-color: #cbd5e1; 
+    padding: 30px;
+    border-radius: 4px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.lista-itens p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+.btn-finalizar {
+    background-color: #00c853; 
+    color: #000000;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+    width: fit-content;
+    border-radius: 2px;
+}
+.grid-imagens {
+    background-color: #cbd5e1;
+    padding: 20px;
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.grid-imagens img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    background-color: #ffffff;
+    border: 1px solid #94a3b8;
+}
